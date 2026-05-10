@@ -1,0 +1,21 @@
+# SafeGuard AI - Backend .gitignore
+
+# ── Secrets ──
+.env
+
+# ── Runtime / logs ──
+alerts.log
+safeguard.db
+snapshots/
+
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
